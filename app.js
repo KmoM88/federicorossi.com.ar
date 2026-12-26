@@ -87,14 +87,24 @@ const CV_LINKS = {
   },
 };
 
-// 1. Bilingual EN / ES Toggle (Original NERV theme & FX locked ON)
+// 1. Bilingual EN / ES Toggle (auto-detects browser language on first visit; Original NERV theme & FX locked ON)
 document.documentElement.setAttribute("data-theme", "original");
 const langBtn = document.getElementById("lang-toggle");
-let currentLang = localStorage.getItem("eva_lang") || "en";
-function applyLang(lang) {
+function detectInitialLang() {
+  const saved = localStorage.getItem("eva_lang");
+  if (saved === "en" || saved === "es") return saved;
+  const browserLangs = navigator.languages?.length
+    ? navigator.languages
+    : [navigator.language || "en"];
+  return browserLangs.some((l) => String(l).toLowerCase().startsWith("es"))
+    ? "es"
+    : "en";
+}
+let currentLang = detectInitialLang();
+function applyLang(lang, persist = false) {
   currentLang = lang === "es" ? "es" : "en";
   document.documentElement.lang = currentLang;
-  localStorage.setItem("eva_lang", currentLang);
+  if (persist) localStorage.setItem("eva_lang", currentLang);
   langBtn.textContent = `LANG: ${currentLang.toUpperCase()}`;
   const dict = I18N[currentLang];
   document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -107,9 +117,9 @@ function applyLang(lang) {
     if (links[kind]) el.setAttribute("href", links[kind]);
   });
 }
-applyLang(currentLang);
+applyLang(currentLang, false);
 langBtn.addEventListener("click", () => {
-  applyLang(currentLang === "en" ? "es" : "en");
+  applyLang(currentLang === "en" ? "es" : "en", true);
 });
 
 // 2. Live Cordoba, Argentina (UTC-3) Clock & Subtle Sync Telemetry Readout
