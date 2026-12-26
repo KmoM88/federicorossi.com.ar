@@ -1,2 +1,620 @@
-<iframe src="https://cv.federicorossi.com.ar" style="position:fixed; top:0; left:0; bottom:0; right:0; width:100%; height:100%; border:none; margin:0; padding:0; overflow:hidden; z-index:999999;">
-</iframe>
+<!doctype html>
+<html lang="en" data-theme="original">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>FEDERICO ROSSI // MAGI-01 DOSSIER</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2307080a'/%3E%3Cpolygon points='32,6 56,20 56,44 32,58 8,44 8,20' fill='none' stroke='%23ff9900' stroke-width='4'/%3E%3Cpolygon points='32,16 46,42 18,42' fill='none' stroke='%23ff2a2a' stroke-width='3.5'/%3E%3Ccircle cx='32' cy='34' r='4' fill='%23ff9900'/%3E%3C/svg%3E"
+    />
+    <meta
+      name="description"
+      content="Federico Daniel Rossi Mescolatti — Electronic Engineer, DevOps & Infrastructure Engineer, ROS Infrastructure PMC Committer. Mission-critical systems across nuclear, aerospace, and robotics."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@500;700&family=Playfair+Display:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+      async
+      defer
+    ></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-console">Skip to main console</a>
+    <div class="crt-scanlines" aria-hidden="true"></div>
+    <div class="hex-backdrop" aria-hidden="true"></div>
+
+    <header class="nerv-header">
+      <div class="header-left">
+        <span class="badge-alert" aria-hidden="true">NERV // 特務機関</span>
+        <span class="header-code" data-i18n="headerCode">PERSONAL DOSSIER · SECTOR AR-CBA</span>
+      </div>
+
+      <div class="header-controls" role="toolbar" aria-label="Console controls">
+        <div class="telemetry-clock" aria-label="Cordoba Argentina local clock (UTC-3)">
+          <span class="telemetry-label">CBA.AR UTC-3</span>
+          <time id="sys-clock">--:--:--</time>
+        </div>
+
+        <button
+          type="button"
+          id="lang-toggle"
+          class="ctrl-btn"
+          aria-label="Switch language between English and Spanish"
+        >
+          LANG: EN
+        </button>
+      </div>
+    </header>
+
+    <div class="hazard-strip" aria-hidden="true"></div>
+
+    <main id="main-console" class="console-grid">
+      <!-- HERO: PILOT / ENGINEER DOSSIER -->
+      <section class="panel hero-panel" aria-labelledby="hero-title">
+        <div class="panel-bar">
+          <span>UNIT // 01 — OPERATOR IDENTIFICATION</span>
+          <span class="status-ok">● ONLINE · SYNC 99.4%</span>
+        </div>
+
+        <div class="hero-body">
+          <div class="hero-identity">
+            <p class="eva-episode-tag" data-i18n="episodeTag">
+              FILE 01: MISSION-CRITICAL INFRASTRUCTURE
+            </p>
+            <h1 id="hero-title" class="eva-title">FEDERICO ROSSI</h1>
+            <p class="eva-fullname">FEDERICO DANIEL ROSSI MESCOLATTI</p>
+            <ul class="role-strip" aria-label="Core roles">
+              <li data-i18n="role1">ELECTRONIC ENGINEER</li>
+              <li data-i18n="role2">DEVOPS &amp; INFRASTRUCTURE</li>
+              <li data-i18n="role3">ROS INFRASTRUCTURE PMC COMMITTER</li>
+            </ul>
+            <p class="eva-summary" data-i18n="summary">
+              Electronic Engineer with solid experience as a DevOps &amp; Infrastructure Engineer across
+              mission-critical industries—nuclear, aerospace, and robotics. ROS Infrastructure PMC
+              Committer specializing in CI/CD automation, build/release pipelines, containerization,
+              cloud &amp; on-prem Linux systems, and AI-assisted engineering workflows.
+            </p>
+
+            <div class="cta-row">
+              <a
+                class="btn-primary"
+                href="https://cv.federicorossi.com.ar"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="ctaCv"
+              >
+                OPEN CV (cv.federicorossi.com.ar) ↗
+              </a>
+              <a
+                class="btn-secondary"
+                href="https://cv.federicorossi.com.ar/RossiFederico-CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                PDF [EN] ↓
+              </a>
+              <a
+                class="btn-secondary"
+                href="https://cv.federicorossi.com.ar/RossiFederico-CV-esp.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                PDF [ES] ↓
+              </a>
+              <a class="btn-ghost" href="#contact" data-i18n="ctaContact">
+                COMM-LINK ↘
+              </a>
+            </div>
+          </div>
+
+          <aside class="telemetry-box" aria-label="Operator telemetry readout">
+            <div class="telemetry-row">
+              <span>BASE LOCATION</span>
+              <strong>CORDOBA, AR</strong>
+            </div>
+            <div class="telemetry-row">
+              <span>CURRENT UNIT</span>
+              <strong>EKUMEN / ROS PMC</strong>
+            </div>
+            <div class="telemetry-row">
+              <span>DOMAINS</span>
+              <strong>NUCLEAR · LEO · ROS 2</strong>
+            </div>
+            <div class="telemetry-row">
+              <span>CLEARANCE</span>
+              <strong class="text-ok">OPEN SOURCE / PROD</strong>
+            </div>
+            <div class="sync-meter">
+              <div class="sync-header">
+                <span>HARMONIC SYNC</span>
+                <span id="sync-value">99.4%</span>
+              </div>
+              <div class="sync-track" aria-hidden="true">
+                <div class="sync-fill"></div>
+              </div>
+            </div>
+
+            <!-- Live Animated Oscilloscope & Spectrum Graph -->
+            <div class="oscilloscope" aria-hidden="true">
+              <svg viewBox="0 0 260 64" class="scope-svg" preserveAspectRatio="none">
+                <g class="scope-grid">
+                  <line x1="0" y1="16" x2="260" y2="16" />
+                  <line x1="0" y1="32" x2="260" y2="32" />
+                  <line x1="0" y1="48" x2="260" y2="48" />
+                  <line x1="65" y1="0" x2="65" y2="64" />
+                  <line x1="130" y1="0" x2="130" y2="64" />
+                  <line x1="195" y1="0" x2="195" y2="64" />
+                </g>
+                <path
+                  class="wave wave-a"
+                  d="M0 32 Q 16 10, 32 32 T 64 32 T 96 32 T 128 32 T 160 32 T 192 32 T 224 32 T 256 32 T 288 32 T 320 32"
+                />
+                <path
+                  class="wave wave-b"
+                  d="M0 32 Q 22 54, 44 32 T 88 32 T 132 32 T 176 32 T 220 32 T 264 32 T 308 32"
+                />
+              </svg>
+              <div class="eq-bars">
+                <span style="--h: 65%; --d: 0.0s"></span>
+                <span style="--h: 90%; --d: 0.2s"></span>
+                <span style="--h: 45%; --d: 0.4s"></span>
+                <span style="--h: 82%; --d: 0.1s"></span>
+                <span style="--h: 55%; --d: 0.35s"></span>
+                <span style="--h: 96%; --d: 0.15s"></span>
+                <span style="--h: 70%; --d: 0.45s"></span>
+                <span style="--h: 40%; --d: 0.25s"></span>
+                <span style="--h: 88%; --d: 0.05s"></span>
+                <span style="--h: 60%; --d: 0.3s"></span>
+                <span style="--h: 78%; --d: 0.5s"></span>
+                <span style="--h: 50%; --d: 0.2s"></span>
+              </div>
+            </div>
+
+            <div class="uplink-mini">
+              <a href="https://github.com/KmoM88" target="_blank" rel="noopener noreferrer">GITHUB</a>
+              <a href="https://gitlab.com/KmoM88" target="_blank" rel="noopener noreferrer">GITLAB</a>
+              <a
+                href="https://www.linkedin.com/in/federicodanielrossimescolatti/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LINKEDIN
+              </a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- TACTICAL MONITOR: MAGI TRIAD CONSENSUS & SYNCH RATIO GRAPH -->
+      <section class="panel" aria-labelledby="triad-title">
+        <div class="panel-bar">
+          <span id="triad-title" data-i18n="triadHeader">MAGI TRIAD CONSENSUS // HARMONIC SYNCH RATIO</span>
+          <span class="status-ok">VOTE: 3 / 3 APPROVED · SYNCH NOMINAL</span>
+        </div>
+
+        <div class="triad-layout" aria-hidden="true">
+          <!-- LEFT: Iconic MAGI 3-Node Interlocking Triad Consensus -->
+          <div class="triad-box">
+            <div class="angel-head">
+              <span>MAGI 合議システム // TRIAD CONSENSUS</span>
+              <span class="node-badge">可決 · GO</span>
+            </div>
+            <div class="triad-stage">
+              <svg viewBox="0 0 320 200" class="triad-svg">
+                <!-- Connecting bus lines with animated pulse -->
+                <g class="triad-bus">
+                  <line x1="112" y1="68" x2="208" y2="68" />
+                  <line x1="112" y1="88" x2="160" y2="128" />
+                  <line x1="208" y1="88" x2="160" y2="128" />
+                </g>
+                <!-- MELCHIOR-1 (top-left) -->
+                <g class="triad-node node-m1">
+                  <polygon points="24,18 134,18 148,40 148,88 24,88" />
+                  <text x="84" y="45" class="triad-label">MELCHIOR-1</text>
+                  <text x="84" y="66" class="triad-vote">可決 · APPROVED</text>
+                </g>
+                <!-- BALTHASAR-2 (top-right) -->
+                <g class="triad-node node-b2">
+                  <polygon points="186,18 296,18 296,88 172,88 172,40" />
+                  <text x="236" y="45" class="triad-label">BALTHASAR-2</text>
+                  <text x="236" y="66" class="triad-vote">可決 · APPROVED</text>
+                </g>
+                <!-- CASPER-3 (bottom-center) -->
+                <g class="triad-node node-c3">
+                  <polygon points="104,116 216,116 232,140 232,184 88,184 88,140" />
+                  <text x="160" y="145" class="triad-label">CASPER-3</text>
+                  <text x="160" y="166" class="triad-vote">可決 · APPROVED</text>
+                </g>
+                <!-- Central Consensus Core -->
+                <circle cx="160" cy="100" r="9" class="triad-core" />
+              </svg>
+            </div>
+            <div class="angel-foot">
+              <span>優先度: AAA // 極秘</span>
+              <span>合議成立: 100%</span>
+            </div>
+          </div>
+
+          <!-- RIGHT: Animated Evangelion Synch Ratio / Phase Harmonics Graph -->
+          <div class="triad-box">
+            <div class="angel-head">
+              <span>A10神経接続 // 同期率波形 (SYNCH RATIO)</span>
+              <span class="status-blue">同調完了 · LOCKED</span>
+            </div>
+            <div class="synch-stage">
+              <svg viewBox="0 0 360 180" class="synch-svg" preserveAspectRatio="none">
+                <g class="scope-grid">
+                  <line x1="0" y1="30" x2="360" y2="30" />
+                  <line x1="0" y1="60" x2="360" y2="60" />
+                  <line x1="0" y1="90" x2="360" y2="90" />
+                  <line x1="0" y1="120" x2="360" y2="120" />
+                  <line x1="0" y1="150" x2="360" y2="150" />
+                  <line x1="60" y1="0" x2="60" y2="180" />
+                  <line x1="120" y1="0" x2="120" y2="180" />
+                  <line x1="180" y1="0" x2="180" y2="180" />
+                  <line x1="240" y1="0" x2="240" y2="180" />
+                  <line x1="300" y1="0" x2="300" y2="180" />
+                </g>
+                <!-- Threshold reference line -->
+                <line x1="0" y1="45" x2="360" y2="45" class="synch-threshold" />
+                <!-- Dual phase-locked harmonic sine waves -->
+                <path
+                  class="synch-wave synch-primary"
+                  d="M0 90 C 20 25, 40 25, 60 90 C 80 155, 100 155, 120 90 C 140 25, 160 25, 180 90 C 200 155, 220 155, 240 90 C 260 25, 280 25, 300 90 C 320 155, 340 155, 360 90 C 380 25, 400 25, 420 90 C 440 155, 460 155, 480 90"
+                />
+                <path
+                  class="synch-wave synch-secondary"
+                  d="M0 90 C 20 145, 40 145, 60 90 C 80 35, 100 35, 120 90 C 140 145, 160 145, 180 90 C 200 35, 220 35, 240 90 C 260 145, 280 145, 300 90 C 320 35, 340 35, 360 90 C 380 145, 400 145, 420 90 C 440 35, 460 35, 480 90"
+                />
+                <path
+                  class="synch-wave synch-harmonic"
+                  d="M0 90 Q 15 58, 30 90 T 60 90 T 90 90 T 120 90 T 150 90 T 180 90 T 210 90 T 240 90 T 270 90 T 300 90 T 330 90 T 360 90 T 390 90 T 420 90"
+                />
+              </svg>
+              <div class="synch-scan-x"></div>
+              <div class="synch-axis">
+                <span>+100%</span>
+                <span>0.00</span>
+                <span>-100%</span>
+              </div>
+            </div>
+            <div class="angel-foot">
+              <span>位相差: 0.02 ms</span>
+              <span>神経深度: +41.7</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="angels-grid" aria-hidden="true">
+          <!-- ANGEL 01: SACHIEL (3rd Angel) -->
+          <div class="angel-card">
+            <div class="angel-head">
+              <span>第3使徒 // SACHIEL</span>
+              <span class="angel-tag">パターン青</span>
+            </div>
+            <div class="angel-stage">
+              <svg viewBox="0 0 140 120" class="angel-svg">
+                <g class="at-ring">
+                  <polygon points="70,8 112,26 128,60 112,94 70,112 28,94 12,60 28,26" class="hex-outer" />
+                  <polygon points="70,22 100,35 112,60 100,85 70,98 40,85 28,60 40,35" class="hex-inner" />
+                </g>
+                <!-- Stylized Sachiel mask + core -->
+                <g class="angel-float">
+                  <path d="M70 28 L88 46 L82 80 L70 92 L58 80 L52 46 Z" class="angel-wire" />
+                  <line x1="70" y1="28" x2="70" y2="92" class="angel-wire-dim" />
+                  <circle cx="62" cy="54" r="3" class="angel-eye" />
+                  <circle cx="78" cy="54" r="3" class="angel-eye" />
+                  <circle cx="70" cy="70" r="6" class="angel-core" />
+                </g>
+              </svg>
+              <div class="scan-line"></div>
+            </div>
+            <div class="angel-foot">
+              <span>PHASE: 0.412</span>
+              <span>WAVE: 84.2 Hz</span>
+            </div>
+          </div>
+
+          <!-- ANGEL 02: RAMIEL (5th Angel - Rotating Octahedron) -->
+          <div class="angel-card">
+            <div class="angel-head">
+              <span>第5使徒 // RAMIEL</span>
+              <span class="angel-tag">追尾中</span>
+            </div>
+            <div class="angel-stage">
+              <svg viewBox="0 0 140 120" class="angel-svg">
+                <g class="at-ring reverse">
+                  <polygon points="70,8 112,26 128,60 112,94 70,112 28,94 12,60 28,26" class="hex-outer" />
+                </g>
+                <!-- Iconic Ramiel octahedron crystal -->
+                <g class="angel-float delay-1">
+                  <polygon points="70,18 106,60 70,102 34,60" class="angel-wire ramiel-blue" />
+                  <line x1="34" y1="60" x2="106" y2="60" class="angel-wire ramiel-blue" />
+                  <line x1="70" y1="18" x2="70" y2="102" class="angel-wire-dim" />
+                  <polygon points="70,34 88,60 70,86 52,60" class="angel-wire-dim" />
+                  <circle cx="70" cy="60" r="5" class="angel-core" />
+                </g>
+              </svg>
+              <div class="scan-line delay-1"></div>
+            </div>
+            <div class="angel-foot">
+              <span>A.T. INDEX: 9.81</span>
+              <span>GEO-FRONT: CLEAR</span>
+            </div>
+          </div>
+
+          <!-- ANGEL 03: SHAMSHEL (4th Angel - Kinetic Halo/Ribbon) -->
+          <div class="angel-card">
+            <div class="angel-head">
+              <span>第4使徒 // SHAMSHEL</span>
+              <span class="angel-tag">待機</span>
+            </div>
+            <div class="angel-stage">
+              <svg viewBox="0 0 140 120" class="angel-svg">
+                <g class="at-ring">
+                  <circle cx="70" cy="60" r="46" class="hex-outer" stroke-dasharray="6 4" />
+                  <circle cx="70" cy="60" r="32" class="hex-inner" stroke-dasharray="3 5" />
+                </g>
+                <!-- Stylized Shamshel crest & twin whips -->
+                <g class="angel-float delay-2">
+                  <path d="M70 22 C 92 34, 92 62, 70 76 C 48 62, 48 34, 70 22 Z" class="angel-wire" />
+                  <path d="M58 68 C 36 78, 34 94, 46 102" class="angel-wire-accent" />
+                  <path d="M82 68 C 104 78, 106 94, 94 102" class="angel-wire-accent" />
+                  <circle cx="70" cy="48" r="5" class="angel-core" />
+                </g>
+              </svg>
+              <div class="scan-line delay-2"></div>
+            </div>
+            <div class="angel-foot">
+              <span>SYNC DRIFT: 0.03%</span>
+              <span>SPECTRUM: BLUE</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MAGI 3-NODE CONSENSUS: MISSION-CRITICAL EXPERIENCE -->
+      <section class="panel" aria-labelledby="magi-title">
+        <div class="panel-bar">
+          <span id="magi-title" data-i18n="magiHeader">MAGI SYSTEM // 3-NODE OPERATIONAL RECORD</span>
+          <span class="status-ok">CONSENSUS: 3 / 3 VERIFIED</span>
+        </div>
+
+        <div class="magi-grid">
+          <article class="magi-node">
+            <div class="node-head">
+              <span class="node-id">MELCHIOR-1</span>
+              <span class="node-period">2025 — PRESENT</span>
+            </div>
+            <h2 class="node-title" data-i18n="m1Title">ROBOTICS &amp; ROS 2 INFRASTRUCTURE</h2>
+            <p class="node-org">EKUMEN · OPEN ROBOTICS / ROS PMC · INTRINSIC</p>
+            <p class="node-desc" data-i18n="m1Desc">
+              Core ROS Infrastructure PMC Committer maintaining ros_buildfarm, colcon, rosdistro,
+              rosdep, and bloom. Collaborating with Intrinsic on robotics CI/CD, Kubernetes workloads,
+              reproducible Linux containers, and AI-assisted engineering tooling.
+            </p>
+            <div class="node-foot">
+              <a href="https://github.com/ros-infrastructure" target="_blank" rel="noopener noreferrer">
+                ros-infrastructure ↗
+              </a>
+              <span class="node-badge">ACTIVE</span>
+            </div>
+          </article>
+
+          <article class="magi-node">
+            <div class="node-head">
+              <span class="node-id">BALTHASAR-2</span>
+              <span class="node-period">2022 — 2024</span>
+            </div>
+            <h2 class="node-title" data-i18n="m2Title">LEO SATELLITE CONSTELLATION</h2>
+            <p class="node-org">SATELLOGIC · AEROSPACE DEVOPS</p>
+            <p class="node-desc" data-i18n="m2Desc">
+              Led GitLab CI/CD and Python automation for flight software and embedded Linux across
+              low-Earth-orbit satellites. Built containerized release &amp; test infrastructure for
+              resource-constrained onboard environments.
+            </p>
+            <div class="node-foot">
+              <a href="https://satellogic.com/" target="_blank" rel="noopener noreferrer">
+                satellogic.com ↗
+              </a>
+              <span class="node-badge">VERIFIED</span>
+            </div>
+          </article>
+
+          <article class="magi-node">
+            <div class="node-head">
+              <span class="node-id">CASPER-3</span>
+              <span class="node-period">2016 — 2021</span>
+            </div>
+            <h2 class="node-title" data-i18n="m3Title">NUCLEAR REACTOR RA-10 (I&amp;C)</h2>
+            <p class="node-org">CNEA · CRITICAL SYSTEMS DESIGN</p>
+            <p class="node-desc" data-i18n="m3Desc">
+              Designed and operated high-integrity electronic safety and monitoring systems for the
+              RA-10 nuclear research reactor. Guaranteed long-term reliability and regulatory
+              compliance across mission-critical instrumentation subsystems.
+            </p>
+            <div class="node-foot">
+              <a
+                href="https://www.argentina.gob.ar/cnea"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                CNEA RA-10 ↗
+              </a>
+              <span class="node-badge">VERIFIED</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SUBDOMAINS / NETWORK NODES -->
+      <section class="panel" aria-labelledby="nodes-title">
+        <div class="panel-bar">
+          <span id="nodes-title" data-i18n="nodesHeader">NETWORK NODES // FEDERICOROSSI.COM.AR</span>
+          <span>2 SUBDOMAINS REGISTERED</span>
+        </div>
+
+        <div class="skills-grid">
+          <a class="skill-card node-link" href="https://cv.federicorossi.com.ar" target="_blank" rel="noopener noreferrer">
+            <h3>NODE 01 // cv.federicorossi.com.ar <span class="text-ok">● LIVE</span></h3>
+            <p data-i18n="nodeCvDesc">Interactive HTML resume + printable EN/ES PDF exports.</p>
+          </a>
+          <div class="skill-card">
+            <h3>NODE 02 // blog.federicorossi.com.ar <span class="node-pending">○ INITIALIZING</span></h3>
+            <p data-i18n="nodeBlogDesc">Personal engineering notes on ROS 2, DevOps, Linux &amp; homelab (upcoming).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMM-LINK: CONTACT FORM WIRED TO SHARED FORMS-GATEWAY -->
+      <section id="contact" class="panel" aria-labelledby="contact-title">
+        <div class="panel-bar">
+          <span id="contact-title" data-i18n="contactHeader">NERV COMM-LINK // DIRECT TRANSMISSION</span>
+          <span class="status-ok">TURNSTILE PROTECTED</span>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <p data-i18n="contactIntro">
+              Send an encrypted transmission directly to Federico's inbox via Cloudflare Edge. Ideal
+              for infrastructure consulting, ROS 2 / DevOps collaboration, or speaking inquiries.
+            </p>
+            <ul class="uplink-list">
+              <li>
+                <span>EMAIL</span>
+                <a href="mailto:federicorossi888@gmail.com">federicorossi888@gmail.com</a>
+              </li>
+              <li>
+                <span>CV PORTAL</span>
+                <a href="https://cv.federicorossi.com.ar" target="_blank" rel="noopener noreferrer">
+                  cv.federicorossi.com.ar
+                </a>
+              </li>
+              <li>
+                <span>GITHUB</span>
+                <a href="https://github.com/KmoM88" target="_blank" rel="noopener noreferrer">
+                  github.com/KmoM88
+                </a>
+              </li>
+              <li>
+                <span>LINKEDIN</span>
+                <a
+                  href="https://www.linkedin.com/in/federicodanielrossimescolatti/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  /in/federicodanielrossimescolatti
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form id="comm-form" class="comm-form" novalidate>
+            <!-- Honeypot field for bots -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="website">Website</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="sender-name" data-i18n="labelName">OPERATOR NAME *</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  required
+                  minlength="1"
+                  maxlength="100"
+                  autocomplete="name"
+                  placeholder="Shinji Ikari"
+                  data-error="name-error"
+                />
+                <div id="name-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Please enter your name (1–100 characters).
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="sender-email" data-i18n="labelEmail">RETURN EMAIL *</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  placeholder="you@domain.com"
+                  data-error="email-error"
+                />
+                <div id="email-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Enter a valid email address (e.g. you@domain.com).
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="sender-subject" data-i18n="labelSubject">SUBJECT</label>
+              <input
+                type="text"
+                id="sender-subject"
+                name="subject"
+                maxlength="120"
+                placeholder="Infrastructure / ROS 2 / Consulting"
+              />
+            </div>
+
+            <div class="field">
+              <label for="sender-message" data-i18n="labelMessage">TRANSMISSION BODY *</label>
+              <span id="msg-hint" class="hint" data-i18n="msgHint">Minimum 10 characters.</span>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                required
+                minlength="10"
+                maxlength="2000"
+                aria-describedby="msg-hint"
+                placeholder="Write your message here..."
+                data-error="message-error"
+              ></textarea>
+              <div id="message-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Message must be between 10 and 2000 characters.
+              </div>
+            </div>
+
+            <div class="turnstile-wrap">
+              <div
+                class="cf-turnstile"
+                data-sitekey="0x4AAAAAAHCqMQh71ESoTV_Q"
+                data-theme="dark"
+              ></div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" id="submit-btn" class="btn-primary" data-i18n="btnSend">
+                TRANSMIT MESSAGE ▸
+              </button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="nerv-footer">
+      <span>MAGI-01 // FEDERICOROSSI.COM.AR</span>
+      <span>HOSTED ON GITHUB PAGES · PROTECTED BY CLOUDFLARE EDGE</span>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
