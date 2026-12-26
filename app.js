@@ -125,12 +125,12 @@ langBtn.addEventListener("click", () => {
 // 2. Live Cordoba, Argentina (UTC-3) Clock & Subtle Sync Telemetry Readout
 const clockEl = document.getElementById("sys-clock");
 const syncEl = document.getElementById("sync-value");
-const cbaTimeFmt = new Intl.DateTimeFormat("en-GB", {
+const cbaTimeFmt = new Intl.DateTimeFormat("en-US", {
   timeZone: "America/Argentina/Cordoba",
   hour: "2-digit",
   minute: "2-digit",
   second: "2-digit",
-  hour12: false,
+  hour12: true,
 });
 function updateClock() {
   const now = new Date();
