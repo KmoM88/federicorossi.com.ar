@@ -160,6 +160,12 @@ body.fx-paused .crt-scanlines {
   align-items: center;
   gap: 0.75rem;
   flex-wrap: wrap;
+  text-decoration: none;
+  color: inherit;
+}
+
+.header-left:hover .header-code {
+  text-decoration: underline;
 }
 
 .badge-alert {
