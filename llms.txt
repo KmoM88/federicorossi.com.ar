@@ -1,0 +1,15 @@
+# Federico Daniel Rossi Mescolatti (federicorossi.com.ar)
+
+> Electronic Engineer, DevOps & Infrastructure Engineer, and ROS Infrastructure PMC Committer. Mission-critical infrastructure across nuclear (CNEA RA-10), aerospace (Satellogic LEO satellites), and robotics (Ekumen / Open Robotics / Intrinsic).
+
+## Primary Links
+
+- Landing & Contact: https://federicorossi.com.ar/
+- Full Resume (EN): https://cv.federicorossi.com.ar/
+- Full Resume (ES): https://cv.federicorossi.com.ar/index-esp.html
+- Engineering Blog: https://blog.federicorossi.com.ar/
+- Blog LLM Index: https://blog.federicorossi.com.ar/llms.txt
+- Blog RSS Feed: https://blog.federicorossi.com.ar/feed.xml
+- GitHub: https://github.com/KmoM88
+- GitLab: https://gitlab.com/KmoM88
+- LinkedIn: https://www.linkedin.com/in/federicodanielrossimescolatti/

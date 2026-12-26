@@ -16,7 +16,7 @@ const I18N = {
     triadHeader: "MAGI TRIAD CONSENSUS // HARMONIC SYNCH RATIO",
     nodesHeader: "NETWORK NODES // FEDERICOROSSI.COM.AR",
     nodeCvDesc: "Interactive HTML resume + printable EN/ES PDF exports.",
-    nodeBlogDesc: "Personal engineering notes on ROS 2, DevOps, Linux & homelab (upcoming).",
+    nodeBlogDesc: "Personal engineering notes on ROS 2, DevOps, Linux, signal integrity & homelab.",
     magiHeader: "MAGI SYSTEM // 3-NODE OPERATIONAL RECORD",
     m1Title: "ROBOTICS & ROS 2 INFRASTRUCTURE",
     m1Desc:
@@ -52,7 +52,7 @@ const I18N = {
     triadHeader: "CONSENSO TRIADA MAGI // RATIO DE SINCRONIZACIÓN",
     nodesHeader: "NODOS DE RED // FEDERICOROSSI.COM.AR",
     nodeCvDesc: "CV interactivo en HTML + exportación imprimible en PDF (EN/ES).",
-    nodeBlogDesc: "Notas personales de ingeniería sobre ROS 2, DevOps, Linux y homelab (próximamente).",
+    nodeBlogDesc: "Notas personales de ingeniería sobre ROS 2, DevOps, Linux, integridad de señal y homelab.",
     magiHeader: "SISTEMA MAGI // REGISTRO OPERACIONAL DE 3 NODOS",
     m1Title: "ROBÓTICA E INFRAESTRUCTURA ROS 2",
     m1Desc:
