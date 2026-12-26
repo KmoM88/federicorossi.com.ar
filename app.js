@@ -11,6 +11,7 @@ const I18N = {
     summary:
       "Electronic Engineer with solid experience as a DevOps & Infrastructure Engineer across mission-critical industries—nuclear, aerospace, and robotics. ROS Infrastructure PMC Committer specializing in CI/CD automation, build/release pipelines, containerization, cloud & on-prem Linux systems, and AI-assisted engineering workflows.",
     ctaCv: "OPEN CV (cv.federicorossi.com.ar) ↗",
+    ctaPdf: "PDF [EN] ↓",
     ctaContact: "COMM-LINK ↘",
     triadHeader: "MAGI TRIAD CONSENSUS // HARMONIC SYNCH RATIO",
     nodesHeader: "NETWORK NODES // FEDERICOROSSI.COM.AR",
@@ -46,6 +47,7 @@ const I18N = {
     summary:
       "Ingeniero Electrónico con sólida experiencia como Ingeniero DevOps e Infraestructura en industrias de misión crítica: nuclear, aeroespacial y robótica. Committer del ROS Infrastructure PMC especializado en automatización CI/CD, pipelines de build y releases, contenerización, sistemas Linux cloud/on-premise y flujos de ingeniería asistidos por IA.",
     ctaCv: "VER CV (cv.federicorossi.com.ar) ↗",
+    ctaPdf: "PDF [ES] ↓",
     ctaContact: "TRANSMITIR MENSAJE ↘",
     triadHeader: "CONSENSO TRIADA MAGI // RATIO DE SINCRONIZACIÓN",
     nodesHeader: "NODOS DE RED // FEDERICOROSSI.COM.AR",
@@ -74,6 +76,17 @@ const I18N = {
   },
 };
 
+const CV_LINKS = {
+  en: {
+    live: "https://cv.federicorossi.com.ar/",
+    pdf: "https://cv.federicorossi.com.ar/RossiFederico-CV.pdf",
+  },
+  es: {
+    live: "https://cv.federicorossi.com.ar/index-esp.html",
+    pdf: "https://cv.federicorossi.com.ar/RossiFederico-CV-esp.pdf",
+  },
+};
+
 // 1. Bilingual EN / ES Toggle (Original NERV theme & FX locked ON)
 document.documentElement.setAttribute("data-theme", "original");
 const langBtn = document.getElementById("lang-toggle");
@@ -87,6 +100,11 @@ function applyLang(lang) {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     if (dict[key]) el.textContent = dict[key];
+  });
+  const links = CV_LINKS[currentLang];
+  document.querySelectorAll("[data-cv-link]").forEach((el) => {
+    const kind = el.getAttribute("data-cv-link");
+    if (links[kind]) el.setAttribute("href", links[kind]);
   });
 }
 applyLang(currentLang);
