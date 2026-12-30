@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "robots.txt"
+      - "llms.txt"
+      - "og-image.png"
+      - "CNAME"
+      - "*.css"
+      - "*.js"
+      - ".github/workflows/ci.yml"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-checks:
+    name: Static Site Sanity Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify required static & SEO/GEO files
+        run: |
+          for f in index.html robots.txt llms.txt og-image.png CNAME; do
+            test -s "$f" || { echo "Missing or empty: $f"; exit 1; }
+          done
+          grep -q 'federicorossi.com.ar' CNAME
+          grep -q 'application/ld+json' index.html
+          grep -q 'og:image' index.html
+          echo "Static site checks passed."
